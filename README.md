@@ -1,11 +1,21 @@
 
 # Olá! Eu Sou o Demetrius, mas pode me chamar de Deme ! 🙋🏽‍♂️
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/demetrius-navarro-412549357/)
-[![TikTok](https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@emeddev?_r=1&_t=ZS-92nM6bjw1D7)
+<p align="center">
+  <a href="https://www.linkedin.com/in/demetrius-navarro-412549357/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://www.tiktok.com/@emeddev?_r=1&_t=ZS-92nM6bjw1D7">
+    <img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" />
+  </a>
+</p>
 
 
-![Texto Alternativo](https://media.giphy.com/media/u2pmTWUi0MXjyrMaVj/giphy.gif)
+
+<p align="center">
+  <img src="https://media.giphy.com/media/u2pmTWUi0MXjyrMaVj/giphy.gif" alt="Texto Alternativo">
+</p>
+
 
 ### Desde novo, tenho amor e curiosidade pela tecnologia. Acredito que o conhecimento só faz sentido quando é compartilhado, e meu objetivo é usá-lo para ensinar segurança digital, ajudar pessoas a se protegerem no uso de aplicativos e contribuir para um mundo digital mais seguro.
 
